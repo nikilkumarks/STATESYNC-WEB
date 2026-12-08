@@ -1,0 +1,16 @@
+# Local Supabase CLI configuration only (`npx supabase start`).
+# For production, configure Site URL and Redirect URLs in the Supabase Dashboard
+# under Authentication -> URL Configuration (e.g. https://your-app.vercel.app/auth/callback).
+project_id = "statesync-web"
+
+[auth]
+enabled = true
+site_url = "http://localhost:3000"
+additional_redirect_urls = [
+  "http://localhost:3000/auth/callback",
+  "http://127.0.0.1:3000/auth/callback"
+]
+
+[auth.email]
+enable_signup = true
+enable_confirmations = false
